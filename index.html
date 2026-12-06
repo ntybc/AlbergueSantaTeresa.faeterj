@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Albergue Santa Teresa</title>
+    <link rel="stylesheet" href="css/estilo.css?v=3">
+</head>
+<body>
+
+<header class="cabecalho">
+    <div class="container">
+        <a href="#inicio" class="logo">
+            <div class="logo-circulo">ST</div>
+            <div>
+                <div class="logo-nome">Santa Teresa</div>
+                <div class="logo-sub">Albergue</div>
+            </div>
+        </a>
+
+        <nav class="menu">
+            <a href="#inicio">Home</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#servicos">Serviços</a>
+            <a href="#contato">Contato</a>
+        </nav>
+
+        <div class="area-login">
+            <button id="botao-entrar" class="botao-login" onclick="abrirModal('modal-login')">Login</button>
+            <div id="area-cliente" class="area-login escondido">
+                <span>Olá, <b id="nome-cliente"></b></span>
+                <button class="botao botao-pequeno amarelo" onclick="abrirPainel()">Minhas Reservas</button>
+                <button class="botao botao-pequeno terracota" onclick="sair()">Sair</button>
+            </div>
+        </div>
+    </div>
+</header>
+
+<main>
+    <section id="inicio" class="hero">
+        <div class="hero-conteudo">
+            <h1>Bem-vindo ao coração de Santa Teresa</h1>
+            <p>Experimente o charme boêmio do Rio de Janeiro em um albergue acolhedor, onde tradição e modernidade se encontram</p>
+            <div class="hero-botoes">
+                <button class="amarelo-escuro" onclick="abrirModal('modal-cadastro')">Primeiro Acesso <i data-lucide="arrow-right"></i></button>
+                <button class="verde" onclick="abrirQuartos()">Conhecer Quartos <i data-lucide="arrow-right"></i></button>
+                <button class="terracota" onclick="abrirReserva()">Fazer Reserva <i data-lucide="arrow-right"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao">
+        <div class="container">
+            <h2>Conheça Nossos Espaços</h2>
+            <p class="subtitulo">Ambientes pensados para o seu conforto e para encontros entre viajantes</p>
+            <div class="grade-3">
+                <div class="foto"><img src="img/quarto8.jpg" alt="Quartos"><div class="foto-texto"><h3>Quartos Confortáveis</h3><p>Camas aconchegantes e ambiente tranquilo</p></div></div>
+                <div class="foto"><img src="img/cozinha.jpg" alt="Cozinha"><div class="foto-texto"><h3>Espaços Compartilhados</h3><p>Cozinha completa para você usar</p></div></div>
+                <div class="foto"><img src="img/santa-teresa.jpg" alt="Santa Teresa"><div class="foto-texto"><h3>Santa Teresa</h3><p>O bairro mais charmoso do Rio</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao parceiros">
+        <div class="container">
+            <h2>Nossos Parceiros</h2>
+            <p class="subtitulo">Aproveite vantagens exclusivas em estabelecimentos selecionados de Santa Teresa</p>
+            <div class="grade-4">
+                <div class="parceiro"><img src="img/parceiro1.jpg" alt=""><div><h3>Restaurante Aprazível</h3><p>Desconto de 30% para hóspedes</p></div></div>
+                <div class="parceiro"><img src="img/parceiro2.jpg" alt=""><div><h3>Café do Alto</h3><p>Café da manhã especial</p></div></div>
+                <div class="parceiro"><img src="img/parceiro3.jpg" alt=""><div><h3>Bar do Mineiro</h3><p>Drinks com desconto</p></div></div>
+                <div class="parceiro"><img src="img/parceiro4.jpg" alt=""><div><h3>Bondinho de Santa Teresa</h3><p>Informações e ingressos</p></div></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="sobre" class="secao branco">
+        <div class="container">
+            <h2>Sobre o Albergue Santa Teresa</h2>
+            <p class="subtitulo">Localizado no charmoso bairro de Santa Teresa, nosso albergue oferece uma experiência única que combina a autenticidade da cultura carioca com instalações modernas e confortáveis.</p>
+            <div class="grade-4">
+                <div class="recurso"><div class="icone-redondo"><i data-lucide="map-pin"></i></div><h3>Localização Privilegiada</h3><p class="texto-cinza">No coração de Santa Teresa, perto do bondinho histórico e dos melhores restaurantes do bairro</p></div>
+                <div class="recurso"><div class="icone-redondo"><i data-lucide="heart"></i></div><h3>Ambiente Acolhedor</h3><p class="texto-cinza">Combine o charme boêmio com conforto moderno em um espaço reservado e silencioso</p></div>
+                <div class="recurso"><div class="icone-redondo"><i data-lucide="users"></i></div><h3>Comunidade Vibrante</h3><p class="texto-cinza">Conheça viajantes de todo o mundo em nossos espaços compartilhados</p></div>
+                <div class="recurso"><div class="icone-redondo"><i data-lucide="award"></i></div><h3>Qualidade Garantida</h3><p class="texto-cinza">Quartos limpos, camas confortáveis e serviços de primeira qualidade</p></div>
+            </div>
+            <div class="historia">
+                <img src="img/cozinha.jpg" alt="Cozinha compartilhada">
+                <div>
+                    <h3>Nossa História</h3>
+                    <p>Fundado com o propósito de criar um espaço onde viajantes de todas as nacionalidades pudessem se encontrar e compartilhar experiências, o Albergue Santa Teresa se tornou um ponto de encontro para aventureiros que buscam conhecer o verdadeiro Rio de Janeiro.</p>
+                    <p>Com uma arquitetura que preserva o charme histórico do bairro e amenidades modernas, oferecemos o equilíbrio perfeito entre tradição e conforto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicos" class="secao">
+        <div class="container">
+            <h2>Serviços e Comodidades</h2>
+            <p class="subtitulo">Tudo o que você precisa para uma estadia confortável</p>
+            <div class="grade-4">
+                <div class="cartao comodidade"><div class="icone"><i data-lucide="wifi"></i></div><h4>Wi-Fi Grátis</h4></div>
+                <div class="cartao comodidade"><div class="icone"><i data-lucide="bed"></i></div><h4>Roupas de Cama</h4></div>
+                <div class="cartao comodidade"><div class="icone"><i data-lucide="utensils"></i></div><h4>Cozinha Compartilhada</h4></div>
+                <div class="cartao comodidade"><div class="icone"><i data-lucide="shirt"></i></div><h4>Lavanderia</h4></div>
+                <div class="cartao comodidade"><div class="icone"><i data-lucide="car"></i></div><h4>Estacionamento (limitado)</h4></div>
+                <div class="cartao comodidade"><div class="icone"><i data-lucide="trees"></i></div><h4>Jardim</h4></div>
+                <div class="cartao comodidade"><div class="icone"><i data-lucide="gamepad-2"></i></div><h4>Salão de Jogos</h4></div>
+                <div class="cartao comodidade"><div class="icone"><i data-lucide="tv"></i></div><h4>Sala de TV</h4></div>
+            </div>
+            <div class="grade-2" style="margin-top: 64px">
+                <div class="cartao">
+                    <h3>Horários</h3>
+                    <div class="linha-icone"><div class="quadradinho amarelo"><i data-lucide="clock"></i></div><div><b>Check-in</b><p class="texto-cinza">A partir das 12:00</p></div></div>
+                    <div class="linha-icone"><div class="quadradinho terracota"><i data-lucide="clock"></i></div><div><b>Check-out</b><p class="texto-cinza">Até as 12:00</p></div></div>
+                </div>
+                <div class="cartao">
+                    <h3>Regras de Convivência</h3>
+                    <div class="linha-icone"><i data-lucide="cigarette-off"></i> Proibido fumar nas dependências</div>
+                    <div class="linha-icone"><i data-lucide="ban"></i> Proibido uso de drogas</div>
+                    <div class="linha-icone"><i data-lucide="dog"></i> Não aceitamos animais</div>
+                    <div class="linha-icone"><i data-lucide="volume-x"></i> Silêncio das 22h às 8h</div>
+                </div>
+            </div>
+            <div class="parceria">
+                <div class="circulo"><i data-lucide="utensils"></i></div>
+                <div>
+                    <h3>Parceria para Alimentação</h3>
+                    <p>Hóspedes têm 30% de desconto no restaurante parceiro do bairro. Basta apresentar a reserva.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="secao branco">
+        <div class="container">
+            <h2>O Que Nossos Hóspedes Dizem</h2>
+            <p class="subtitulo">Experiências reais de viajantes que se hospedaram conosco</p>
+            <div class="grade-3">
+                <div class="avaliacao"><div class="estrelas">★★★★★</div><p>"Lugar incrível! A localização em Santa Teresa é perfeita, perto de tudo e com aquele charme boêmio que adoro. Os quartos são limpos e confortáveis."</p><b>Maria Silva</b></div>
+                <div class="avaliacao"><div class="estrelas">★★★★★</div><p>"Experiência maravilhosa! A equipe é super atenciosa e o ambiente é acolhedor. Voltarei com certeza!"</p><b>João Santos</b></div>
+                <div class="avaliacao"><div class="estrelas">★★★★★</div><p>"Melhor custo-benefício do Rio! Conheci pessoas incríveis e a vista é de tirar o fôlego. Recomendo!"</p><b>Ana Costa</b></div>
+                <div class="avaliacao"><div class="estrelas">★★★★☆</div><p>"Albergue muito bom! Ótima estrutura e localização privilegiada no coração de Santa Teresa. WiFi funciona perfeitamente."</p><b>Pedro Oliveira</b></div>
+                <div class="avaliacao"><div class="estrelas">★★★★★</div><p>"Simplesmente perfeito! A decoração retrô é linda e o atendimento impecável. Me senti em casa. Recomendo muito!"</p><b>Carla Mendes</b></div>
+                <div class="avaliacao"><div class="estrelas">★★★★☆</div><p>"Ótima experiência! WiFi rápido, cozinha bem equipada e uma vibe incrível. Santa Teresa é demais e o albergue complementa perfeitamente!"</p><b>Lucas Ferreira</b></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="secao">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <p class="subtitulo">Estamos prontos para receber você em Santa Teresa</p>
+            <div class="grade-2">
+                <div>
+                    <div class="contato-item"><div class="quadradinho amarelo"><i data-lucide="map-pin"></i></div><div><h4>Endereço</h4><p>Bairro de Santa Teresa<br>Região Central, Rio de Janeiro - RJ<br>Perto do bondinho histórico</p></div></div>
+                    <div class="contato-item"><div class="quadradinho verde"><i data-lucide="mail"></i></div><div><h4>E-mail</h4><span>contato@alberguesantateresa.com.br</span></div></div>
+                    <div class="contato-item"><div class="quadradinho terracota"><i data-lucide="phone"></i></div><div><h4>Telefone / WhatsApp</h4><span>(21) 3000-0000</span></div></div>
+                    <h4>Siga-nos</h4>
+                    <div class="linha-icone" style="margin-top:8px"><a class="quadradinho terracota" href="#"><i data-lucide="instagram"></i></a><a class="quadradinho" style="background:#1877F2" href="#"><i data-lucide="facebook"></i></a></div>
+                </div>
+                <div class="mapa">
+                    <iframe src="https://www.google.com/maps?q=Santa+Teresa,+Rio+de+Janeiro&output=embed" width="100%" height="100%" style="border:0" loading="lazy" title="Mapa"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="rodape">
+    <div class="container">
+        <div class="grade-3">
+            <div><h3>Albergue Santa Teresa</h3><p>Experimente o charme boêmio do Rio de Janeiro em um albergue acolhedor, onde tradição e modernidade se encontram.</p></div>
+            <div><h3>Links Rápidos</h3><ul><li><a href="#inicio">Home</a></li><li><a href="#sobre">Sobre</a></li><li><a href="#servicos">Serviços</a></li><li><a href="#contato">Contato</a></li></ul></div>
+            <div><h3>Contato</h3><p>contato@alberguesantateresa.com.br</p><p>(21) 3000-0000</p><p>Santa Teresa, Rio de Janeiro</p></div>
+        </div>
+        <div class="rodape-fim">
+            <p>© 2025 Albergue Santa Teresa. Todos os direitos reservados.</p>
+            <p>Feito com ♥ no Rio de Janeiro</p>
+        </div>
+    </div>
+</footer>
+
+<div id="modal-login" class="modal escondido">
+    <div class="modal-caixa pequena">
+        <div class="modal-topo"><h2>Entrar</h2><button class="fechar" onclick="fecharModal('modal-login')"><i data-lucide="x"></i></button></div>
+        <form class="modal-corpo" onsubmit="entrar(event)">
+            <div id="erro-login" class="erro escondido"></div>
+            <div class="campo"><label>E-mail</label><input type="email" id="login-email" required placeholder="seu@email.com"></div>
+            <div class="campo"><label>Senha</label><input type="password" id="login-senha" required placeholder="••••••••"></div>
+            <button class="botao amarelo largura-toda titulo">Entrar</button>
+            <p class="centro texto-cinza" style="margin-top:16px">Não tem uma conta? <button type="button" class="link" onclick="trocarModal('modal-login', 'modal-cadastro')">Cadastre-se</button></p>
+        </form>
+    </div>
+</div>
+
+<div id="modal-cadastro" class="modal escondido">
+    <div class="modal-caixa pequena">
+        <div class="modal-topo"><h2>Criar Conta</h2><button class="fechar" onclick="fecharModal('modal-cadastro')"><i data-lucide="x"></i></button></div>
+        <form class="modal-corpo" onsubmit="cadastrar(event)">
+            <div id="erro-cadastro" class="erro escondido"></div>
+            <div class="campo"><label>Nome completo</label><input id="cad-nome" required></div>
+            <div class="campo"><label>E-mail</label><input type="email" id="cad-email" required></div>
+            <div class="campo"><label>Telefone</label><input id="cad-telefone" placeholder="(21) 99999-9999"></div>
+            <div class="campo"><label>Senha (mínimo 6 caracteres)</label><input type="password" id="cad-senha" required minlength="6"></div>
+            <button class="botao amarelo largura-toda titulo">Cadastrar</button>
+            <p class="centro texto-cinza" style="margin-top:16px">Já tem conta? <button type="button" class="link" onclick="trocarModal('modal-cadastro', 'modal-login')">Entrar</button></p>
+        </form>
+    </div>
+</div>
+
+<div id="modal-quartos" class="modal escondido">
+    <div class="modal-caixa grande">
+        <div class="modal-topo"><h2>Nossos Quartos</h2><button class="fechar" onclick="fecharModal('modal-quartos')"><i data-lucide="x"></i></button></div>
+        <div class="modal-corpo">
+            <p class="texto-cinza" style="margin-bottom:16px">Vagas livres para hoje (<span id="quartos-periodo"></span>). Entrada e saída sempre às 12:00.</p>
+            <div id="lista-quartos" class="grade-3"></div>
+        </div>
+    </div>
+</div>
+
+<div id="modal-detalhes" class="modal escondido">
+    <div class="modal-caixa">
+        <div class="modal-topo"><h2 id="detalhes-titulo">Quarto</h2><button class="fechar" onclick="fecharModal('modal-detalhes')"><i data-lucide="x"></i></button></div>
+        <div class="modal-corpo" id="detalhes-corpo"></div>
+    </div>
+</div>
+
+<div id="modal-reserva" class="modal escondido">
+    <div class="modal-caixa">
+        <div class="modal-topo">
+            <div><h2>Fazer Reserva</h2><small>Passo <span id="numero-passo">1</span> de 3</small></div>
+            <button class="fechar" onclick="fecharModal('modal-reserva')"><i data-lucide="x"></i></button>
+        </div>
+        <div class="modal-corpo">
+            <div id="erro-reserva" class="erro escondido"></div>
+
+            <div id="passo-1">
+                <h3>Selecione as Datas</h3>
+                <div class="grade-2" style="gap:16px; margin-top:16px">
+                    <div class="campo"><label>Data de entrada (12:00)</label><input type="date" id="data-inicio"></div>
+                    <div class="campo"><label>Número de diárias</label><input type="number" id="numero-diarias" min="1" max="30" value="1"></div>
+                </div>
+                <div class="campo">
+                    <label>Banheiro no quarto</label>
+                    <div class="opcoes">
+                        <button type="button" class="opcao marcada" data-banheiro="" onclick="escolherBanheiro(this)">Todos</button>
+                        <button type="button" class="opcao" data-banheiro="com" onclick="escolherBanheiro(this)">Com banheiro</button>
+                        <button type="button" class="opcao" data-banheiro="sem" onclick="escolherBanheiro(this)">Sem banheiro</button>
+                    </div>
+                </div>
+                <p class="aviso">A entrada e a saída são sempre ao meio-dia (12:00). Cada diária vai de 12:00 até 12:00 do dia seguinte.</p>
+                <button class="botao amarelo largura-toda titulo" onclick="verificarDisponibilidade()">Verificar Disponibilidade</button>
+            </div>
+
+            <div id="passo-2" class="escondido">
+                <h3>Escolha seu Quarto</h3>
+                <p class="texto-cinza" id="texto-periodo"></p>
+                <div id="quartos-disponiveis" class="grade-3" style="gap:16px; margin-top:16px"></div>
+                <div id="config" class="config escondido">
+                    <h3 id="config-titulo">Configuração</h3>
+                    <label style="display:flex; gap:8px; margin-top:12px"><input type="checkbox" id="quarto-inteiro" onchange="marcarQuartoInteiro()"> Reservar quarto inteiro</label>
+                    <div id="lista-vagas" class="vagas"></div>
+                    <p class="total" style="margin-top:16px">Total: <span id="total-passo2">R$ 0,00</span></p>
+                </div>
+                <div class="dois-botoes">
+                    <button class="botao contorno" onclick="mostrarPasso(1)">Voltar</button>
+                    <button class="botao amarelo titulo" onclick="criarReserva()">Continuar para Pagamento</button>
+                </div>
+            </div>
+
+            <div id="passo-3" class="escondido">
+                <div class="resumo">
+                    <h3 style="color:var(--azul)">Resumo da Reserva</h3>
+                    <div id="resumo"></div>
+                </div>
+                <form onsubmit="pagar(event)">
+                    <h3>Dados do Cartão</h3>
+                    <div class="campo" style="margin-top:12px"><label>Número do Cartão</label><input id="cartao-numero" required placeholder="1234 5678 9012 3456" maxlength="23"></div>
+                    <div class="campo"><label>Nome no Cartão</label><input id="cartao-nome" required placeholder="NOME COMO NO CARTÃO"></div>
+                    <div class="grade-2" style="gap:16px">
+                        <div class="campo"><label>Validade</label><input id="cartao-validade" required placeholder="MM/AA" maxlength="5"></div>
+                        <div class="campo"><label>CVV</label><input id="cartao-cvv" required placeholder="123" maxlength="4"></div>
+                    </div>
+                    <p class="aviso">Pagamento integral no cartão de crédito. Não há opção de parcelamento.</p>
+                    <div class="dois-botoes">
+                        <button type="button" class="botao contorno" onclick="pagarDepois()">Pagar depois</button>
+                        <button class="botao amarelo titulo">Confirmar Pagamento</button>
+                    </div>
+                </form>
+            </div>
+
+            <div id="passo-fim" class="escondido centro">
+                <div class="sucesso" id="mensagem-fim"></div>
+                <button class="botao amarelo titulo" onclick="abrirPainel()">Ver Minhas Reservas</button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="modal-painel" class="modal escondido">
+    <div class="modal-caixa">
+        <div class="modal-topo"><h2>Minhas Reservas</h2><button class="fechar" onclick="fecharModal('modal-painel')"><i data-lucide="x"></i></button></div>
+        <div class="modal-corpo">
+            <div id="mensagem-painel" class="escondido"></div>
+            <p class="aviso">O cancelamento só pode ser feito até 3 dias antes da data de entrada.</p>
+            <div id="lista-reservas"></div>
+        </div>
+    </div>
+</div>
+
+<script src="js/lucide.min.js?v=3"></script>
+<script src="js/funcoes.js?v=3"></script>
+<script src="js/reserva.js?v=3"></script>
+<script src="js/painel.js?v=3"></script>
+</body>
+</html>
